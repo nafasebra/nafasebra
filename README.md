@@ -3,6 +3,7 @@
 I'm Nafas Ebrahimi, a full-stack software engineer who builds reliable systems, solving complex problems, and understanding how things work under the hood. I love understanding complex things, breaking them down, and turning ideas into working software. Always curious, always building.
 
 Open to interesting projects, collaborations, and conversations.
+
 [![Email](https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ebranafas@gmail.com)
 
 
